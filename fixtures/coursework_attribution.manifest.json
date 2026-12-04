@@ -1,0 +1,17 @@
+{
+  "synthetic_only": true,
+  "generator": "generate_coursework_capture.py",
+  "file": "coursework_attribution.pcapng",
+  "sha256": "23ab0580fc14e6e5bef968e4236420208792eead7d4a099b7912153e3d4ce7f5",
+  "packet_count": 7,
+  "processes": [
+    {
+      "pid": 41001,
+      "name": "demo-curl"
+    },
+    {
+      "pid": 42002,
+      "name": "demo-ping"
+    }
+  ]
+}

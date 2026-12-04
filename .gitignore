@@ -1,0 +1,14 @@
+/target/
+**/target/
+.DS_Store
+*.app
+*.dmg
+*.pkg
+*.log
+.env
+.env.*
+*.pcap
+*.pcapng
+!/fixtures/*.pcap
+!/fixtures/*.pcapng
+!/crates/cli/fixtures/*.pcap

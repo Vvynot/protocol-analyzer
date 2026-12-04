@@ -1,0 +1,15 @@
+{
+  "synthetic_only": true,
+  "generator": "generate_fixtures.py",
+  "pcap": {
+    "file": "demo_traffic.pcap",
+    "sha256": "db17af3fa022a945e7386412c160d30abbcf0ad19bb2a3cb201f73f3989d266e",
+    "packet_count": 9
+  },
+  "pcapng": {
+    "file": "timeline_edge_cases.pcapng",
+    "sha256": "80d38f63f1a7f662978f9321bedd2d23509de2835d95f7a8e7f2de0a382a8ee7",
+    "packet_count": 4
+  },
+  "addressing": "Documentation-only IPv4 ranges (RFC 5737), locally administered MAC addresses."
+}

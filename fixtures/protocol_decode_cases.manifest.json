@@ -1,0 +1,27 @@
+{
+  "synthetic_only": true,
+  "generator": "generate_protocol_decode_cases.py",
+  "file": "protocol_decode_cases.pcapng",
+  "sha256": "e14c24c1f4f2b0e5ee58389bb304ab0a6542a0547803646bcb8d89c06e9b20b3",
+  "packet_count": 8,
+  "linktypes_by_packet": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    101
+  ],
+  "cases": [
+    "Ethernet / IPv4 / ICMPv4 echo request",
+    "Ethernet / IPv4 / ICMPv4 echo reply",
+    "Ethernet / IPv4 / ICMPv4 time exceeded with quoted IPv4/UDP",
+    "Ethernet / IPv4 / ICMPv4 destination unreachable with quoted IPv4/UDP",
+    "single 802.1Q VLAN / IPv4 / UDP",
+    "truncated Ethernet header with larger original length",
+    "truncated IPv4 header with larger original length",
+    "raw IPv4 / ICMPv4 echo request"
+  ]
+}
